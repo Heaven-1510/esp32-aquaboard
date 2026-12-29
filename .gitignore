@@ -1,0 +1,17 @@
+# Compiled binaries & build artifacts
+*.bin
+*.elf
+*.map
+*.hex
+build/
+
+# Local secrets (if you add a secrets.h later)
+secrets.h
+**/secrets.h
+
+# IDE / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
