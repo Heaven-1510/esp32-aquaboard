@@ -1,5 +1,9 @@
 # AquaBoard — ESP32 Aquarium Automation Controller
 
+[![Compile ESP32 Firmware](https://github.com/Heaven-1510/esp32-aquaboard/actions/workflows/compile.yml/badge.svg)](https://github.com/Heaven-1510/esp32-aquaboard/actions/workflows/compile.yml)
+[![Release](https://img.shields.io/github/v/release/Heaven-1510/esp32-aquaboard)](https://github.com/Heaven-1510/esp32-aquaboard/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-3fe0ff.svg)](LICENSE)
+
 **AquaBoard** (`v1.2.0`) is a self-hosted ESP32 controller for a 4-socket aquarium power strip with a waterproof DS18B20 temperature probe and DS3231 real-time clock. It serves a glassmorphic, animated underwater web app directly from flash (`PROGMEM`)—no external server, cloud account, or LittleFS UI upload required.
 
 ## Features
@@ -65,3 +69,7 @@ Open `aquaboard_v2/aquaboard_v2.ino` and update:
 ## Safety Notice
 
 This project controls AC mains sockets via relay modules. Use properly rated enclosures, strain relief, fuses/MCB protection, and double-check all high-voltage wiring before powering up. Always test the heater thermostat and sensor-disconnect cutoff with a low-voltage load first.
+
+## License
+
+Released under the [MIT License](LICENSE).
